@@ -1,0 +1,35 @@
+# E-NOSE SIGNAL LAB V2.0 Configuration
+# Departemen Teknik Instrumentasi, Fakultas Vokasi, ITS
+
+[app]
+name = "E-NOSE SIGNAL LAB V2.0"
+version = "2.0.0"
+institution = "Departemen Teknik Instrumentasi, Fakultas Vokasi, ITS"
+course = "Sistem Pengolahan Sinyal (SPS)"
+lecturer = "Ahmad Radhy, S.Si., M.Si."
+
+[paths]
+project_root = "C:/ENose_Signal_Lab_2026"
+datasheets_root = "C:/ENose_Signal_Lab_2026/Datasheets"
+exports_root = "C:/ENose_Signal_Lab_2026/exports"
+python_executable = "C:/ENose_Signal_Lab_2026/.venv/Scripts/python.exe"
+
+[datasets]
+ignore_patterns = ["__MACOSX", "._*", ".DS_Store", "Thumbs.db"]
+
+[datasets.directories]
+beef = "Dataset for electronic nose from various beef cuts"
+pork = "The dataset for pork adulteration from electronic nose system"
+nh3_h2 = "NH3H2 Gas mixture dataset for Electronic Nose system"
+explosives = "Mixed explosives dataset"
+polymer = "Multi-Task Spiking Neural Network for Simultaneous Vapor Recognition and Concentration Estimation"
+staircase = "Staircase thermal modulation artificial OB dataset"
+calibration = "Calibration chemicals selection for electronic noses based on Silhouette coefficient"
+fruit = "MOS-Based Gas and NIR Spectral Sensors Data for Quality Analysis of Fruits and Vegetables"
+
+[quality]
+quasi_constant_std_threshold = 1e-9
+dropout_max_consecutive = 5
+saturation_error_codes = [-5000.0]
+spike_zscore_threshold = 6.0
+dt_jitter_rel_tolerance = 0.05
